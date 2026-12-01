@@ -1,68 +1,68 @@
-<div align="center">
-
 # The Data-Driven Social Engagement Initiative
 
-### An analytics platform for understanding content performance, audience relatability, and emerging topic opportunities.
+**An analytics platform for understanding content performance, audience relatability, and emerging topic opportunities.**
 
-[!\[Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[!\[Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[!\[Pandas](https://img.shields.io/badge/Data-Pandas-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[!\[scikit--learn](https://img.shields.io/badge/ML-scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[!\[Plotly](https://img.shields.io/badge/Charts-Plotly-3F4F75?logo=plotly&logoColor=white)](https://plotly.com/)
-[!\[Database](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?logo=streamlit&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white" />
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white" />
+  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-Visualization-3F4F75?logo=plotly&logoColor=white" />
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white" />
+</p>
 
-**Python · Streamlit · NLP · Statistical Analysis · Machine Learning · Trend Forecasting**
+<p align="center">
+  **Python · Streamlit · NLP · Statistical Analysis · Machine Learning · Trend Forecasting**
+</p>
 
-</div>
-
-\---
+---
 
 ## Table of Contents
 
-* [Project Overview](#project-overview)
-* [Problem Statement](#problem-statement)
-* [Project Goals](#project-goals)
-* [Key Capabilities](#key-capabilities)
-* [Dashboard Walkthrough](#dashboard-walkthrough)
-* [Screenshots and Visual Showcase](#screenshots-and-visual-showcase)
-* [System Architecture](#system-architecture)
-* [End-to-End Data Flow](#end-to-end-data-flow)
-* [Technology Stack](#technology-stack)
-* [Repository Structure](#repository-structure)
-* [Analytics and Methodology](#analytics-and-methodology)
+- [Project Overview](#project-overview)
+- [Problem Statement](#problem-statement)
+- [Project Goals](#project-goals)
+- [Key Capabilities](#key-capabilities)
+- [Dashboard Walkthrough](#dashboard-walkthrough)
+- [Screenshots and Visual Showcase](#screenshots-and-visual-showcase)
+- [System Architecture](#system-architecture)
+- [End-to-End Data Flow](#end-to-end-data-flow)
+- [Technology Stack](#technology-stack)
+- [Repository Structure](#repository-structure)
+- [Analytics and Methodology](#analytics-and-methodology)
+  - [Content Data Normalisation](#1-content-data-normalisation)
+  - [Virality Scoring](#2-virality-scoring)
+  - [Comment Relatability and NLP](#3-comment-relatability-and-nlp)
+  - [Statistical Experiment Analysis](#4-statistical-experiment-analysis)
+  - [Machine-Learning Recommendations](#5-machine-learning-recommendations)
+  - [Trend Detection and Forecasting](#6-trend-detection-and-forecasting)
+- [Supported Data Sources](#supported-data-sources)
+- [Dataset and Data Dictionary](#dataset-and-data-dictionary)
+- [Generated Outputs](#generated-outputs)
+- [Prerequisites](#prerequisites)
+- [Installation and Execution](#installation-and-execution)
+  - [Windows](#windows-cmd)
+  - [macOS and Linux](#macos-and-linux)
+  - [Optional Launcher Scripts](#optional-launcher-scripts)
+  - [First-Run Workflow](#first-run-workflow)
+- [Command-Line Reference](#command-line-reference)
+- [Environment Configuration](#environment-configuration)
+- [Using CSV Data](#using-csv-data)
+- [Connecting Instagram](#connecting-instagram)
+- [Connecting YouTube](#connecting-youtube)
+- [Optional Integrations](#optional-integrations)
+- [Testing and Validation](#testing-and-validation)
+- [Reproducibility](#reproducibility)
+- [Security and Privacy](#security-and-privacy)
+- [Known Limitations](#known-limitations)
+- [Troubleshooting](#troubleshooting)
+- [Deployment Notes](#deployment-notes)
+- [Potential Future Improvements](#potential-future-improvements)
+- [Contributing](#contributing)
+- [License](#license)
+- [Acknowledgements and References](#acknowledgements-and-references)
 
-  * [Content Data Normalisation](#1-content-data-normalisation)
-  * [Virality Scoring](#2-virality-scoring)
-  * [Comment Relatability and NLP](#3-comment-relatability-and-nlp)
-  * [Statistical Experiment Analysis](#4-statistical-experiment-analysis)
-  * [Machine-Learning Recommendations](#5-machine-learning-recommendations)
-  * [Trend Detection and Forecasting](#6-trend-detection-and-forecasting)
-* [Supported Data Sources](#supported-data-sources)
-* [Dataset and Data Dictionary](#dataset-and-data-dictionary)
-* [Generated Outputs](#generated-outputs)
-* [Prerequisites](#prerequisites)
-* [Installation and Execution](#installation-and-execution)
-
-  * [Windows](#windows-cmd)
-  * [macOS and Linux](#macos-and-linux)
-* [Command-Line Reference](#command-line-reference)
-* [Environment Configuration](#environment-configuration)
-* [Using CSV Data](#using-csv-data)
-* [Connecting Instagram](#connecting-instagram)
-* [Connecting YouTube](#connecting-youtube)
-* [Optional Integrations](#optional-integrations)
-* [Testing and Validation](#testing-and-validation)
-* [Reproducibility](#reproducibility)
-* [Security and Privacy](#security-and-privacy)
-* [Known Limitations](#known-limitations)
-* [Troubleshooting](#troubleshooting)
-* [Deployment Notes](#deployment-notes)
-* [Potential Future Improvements](#potential-future-improvements)
-* [Contributing](#contributing)
-* [License](#license)
-* [Acknowledgements and References](#acknowledgements-and-references)
-
-\---
+---
 
 ## Project Overview
 
@@ -70,23 +70,25 @@ The **Data-Driven Social Engagement Initiative** is an end-to-end social-content
 
 The platform helps an analyst investigate questions such as:
 
-* Which content topics have the strongest weighted engagement?
-* Do shares and saves contribute more to the project's virality score than likes?
-* What proportion of available comments are classified as relatable by the rule-based NLP workflow?
-* Are observed differences across formats, hooks, caption styles, or posting windows statistically distinguishable?
-* Which content combinations does the recommendation model rank highly based on historical data?
-* Which tracked topic keywords are increasing in interest, and what does a four-week forecast suggest?
+- Which content topics have the strongest weighted engagement?
+- Do shares and saves contribute more to the project's virality score than likes?
+- What proportion of available comments are classified as relatable by the rule-based NLP workflow?
+- Are observed differences across formats, hooks, caption styles, or posting windows statistically distinguishable?
+- Which content combinations does the recommendation model rank highly based on historical data?
+- Which tracked topic keywords are increasing in interest, and what does a four-week forecast suggest?
 
 The application supports four ingestion modes:
 
-1. **Demo mode** — reproducible synthetic post, comment, and trend data; no API credentials required.
-2. **CSV mode** — user-provided post and comment exports based on the included templates.
-3. **Instagram mode** — data retrieved through the Instagram Graph API for an eligible account with configured credentials.
-4. **YouTube mode** — public video and comment data retrieved through the YouTube Data API v3.
+| Mode | Description | Credentials |
+|---|---|---|
+| **Demo** | Reproducible synthetic post, comment, and trend data. | Not required |
+| **CSV** | User-provided post and comment exports based on the included templates. | Not required |
+| **Instagram** | Data retrieved through the Instagram Graph API for an eligible account with configured credentials. | Required |
+| **YouTube** | Public video and comment data retrieved through YouTube Data API v3. | Required |
 
 The default database is SQLite, so a local demonstration can run without setting up a separate database server.
 
-> \\\\\\\*\\\\\\\*Important:\\\\\\\*\\\\\\\* Demo records are synthetic. Their results demonstrate the analytics workflow and must not be represented as findings from a real social-media account.
+> **Important:** Demo records are synthetic. Their results demonstrate the analytics workflow and must not be represented as findings from a real social-media account.
 
 ## Problem Statement
 
@@ -96,139 +98,103 @@ This project brings several analytical perspectives into one workflow: weighted 
 
 ## Project Goals
 
-* Build a repeatable pipeline for generating, importing, normalising, and analysing social-content data.
-* Give higher weights to high-intent engagement actions such as shares and saves in the custom Viral Coefficient.
-* Extract comment-level relatability signals using linguistic triggers and polarity analysis.
-* Compare content attributes using statistical tests, effect sizes, confidence intervals, and multiple-testing correction.
-* Rank candidate content combinations using a Gradient Boosting regression model.
-* Track topic-keyword interest and estimate a four-week trend trajectory.
-* Present the results through a filterable, multi-section Streamlit dashboard.
-* Generate reusable CSV outputs and a Markdown strategy report.
+- Build a repeatable pipeline for generating, importing, normalising, and analysing social-content data.
+- Give higher weights to high-intent engagement actions such as shares and saves in the custom Viral Coefficient.
+- Extract comment-level relatability signals using linguistic triggers and polarity analysis.
+- Compare content attributes using statistical tests, effect sizes, confidence intervals, and multiple-testing correction.
+- Rank candidate content combinations using a Gradient Boosting regression model.
+- Track topic-keyword interest and estimate a four-week trend trajectory.
+- Present the results through a filterable, multi-section Streamlit dashboard.
+- Generate reusable CSV outputs and a Markdown strategy report.
 
 ## Key Capabilities
 
-|Area|Capability|Implementation|
-|-|-|-|
-|Data ingestion|Demo generation, CSV import, Instagram Graph API and YouTube Data API v3|`src/data\\\\\\\_generator.py`, `src/collector.py`|
-|Data preparation|Schema normalisation, inferred topic/caption attributes, derived time features and duplicate removal|`src/utils.py`, `run\\\\\\\_pipeline.py`|
-|Engagement analytics|Weighted Viral Coefficient, engagement rate, save-to-share ratio and topic ranking|`src/virality.py`|
-|Audience analysis|Relatable/Neutral comment labels, polarity scores, trigger groups and post-level aggregation|`src/sentiment.py`|
-|NLP evaluation|Rule-based evaluation and TF-IDF + Logistic Regression cross-validation baseline|`src/evaluate\\\\\\\_nlp.py`|
-|Experimentation|Two-group and multi-group tests, effect sizes, bootstrap intervals, adjusted p-values and sample-size planning|`src/ab\\\\\\\_testing.py`|
-|Recommendations|Gradient Boosting model, cross-validation, feature importance and a balanced weekly plan|`src/recommender.py`|
-|Trend analytics|Topic momentum, Emerging/Rising/Stable/Declining status and four-week damped-Holt forecast|`src/trends.py`|
-|Visualisation|Seven dashboard sections with interactive Plotly charts and filters|`app/dashboard.py`, `app/style.py`|
-|Reporting|Downloadable CSV outputs and generated Markdown report|`src/report.py`, `run\\\\\\\_pipeline.py`|
+| Area | Capability | Implementation |
+|---|---|---|
+| Data ingestion | Demo generation, CSV import, Instagram Graph API and YouTube Data API v3 | `src/data_generator.py`, `src/collector.py` |
+| Data preparation | Schema normalisation, inferred topic/caption attributes, derived time features and duplicate removal | `src/utils.py`, `run_pipeline.py` |
+| Engagement analytics | Weighted Viral Coefficient, engagement rate, save-to-share ratio and topic ranking | `src/virality.py` |
+| Audience analysis | Relatable/Neutral comment labels, polarity scores, trigger groups and post-level aggregation | `src/sentiment.py` |
+| NLP evaluation | Rule-based evaluation and TF-IDF + Logistic Regression cross-validation baseline | `src/evaluate_nlp.py` |
+| Experimentation | Two-group and multi-group tests, effect sizes, bootstrap intervals, adjusted p-values and sample-size planning | `src/ab_testing.py` |
+| Recommendations | Gradient Boosting model, cross-validation, feature importance and a balanced weekly plan | `src/recommender.py` |
+| Trend analytics | Topic momentum, Emerging/Rising/Stable/Declining status and four-week damped-Holt forecast | `src/trends.py` |
+| Visualisation | Seven dashboard sections with interactive Plotly charts and filters | `app/dashboard.py`, `app/style.py` |
+| Reporting | CSV outputs and generated Markdown report | `src/report.py`, `run_pipeline.py` |
 
 ## Dashboard Walkthrough
 
 The Streamlit application contains seven sections. The sidebar filters the displayed post data by date range, topic, video format, and hook type.
 
-|Dashboard section|What it presents|
-|-|-|
-|**Overview**|Summary KPIs, automatically generated observations, virality over time, topic leaderboard, time-slot/topic heatmap, and weighted engagement-action mix.|
-|**Virality \& Growth**|Topic-level virality versus follower growth, post-level relationship analysis, save-to-share ratio over time, and top-performing post records.|
-|**Sentiment (NLP)**|Relatable-comment share, relatability by topic, trigger-frequency distribution, high-scoring comments, common audience words, and an interactive single-comment classifier.|
-|**Experiments**|Statistical verdicts, adjusted significance, effect-size comparisons, configurable group/metric exploration, full test results, and a sample-size planner.|
-|**Strategy**|A ranked next-week content plan with predicted Viral Coefficient ranges, rationale, feature importance, and a CSV download.|
-|**Trends**|Topic-keyword status, recent growth, current interest, four-week forecast values, and historical-versus-forecast charts.|
-|**Data \& Model Quality**|Data quality checks, NLP evaluation metrics, confusion matrix, model error examples, and downloads for posts, comments, and the strategy report.|
+| Dashboard section | What it presents |
+|---|---|
+| **Overview** | Summary KPIs, automatically generated observations, virality over time, topic leaderboard, time-slot/topic heatmap, and weighted engagement-action mix. |
+| **Virality & Growth** | Topic-level virality versus follower growth, post-level relationship analysis, save-to-share ratio over time, and top-performing post records. |
+| **Sentiment (NLP)** | Relatable-comment share, relatability by topic, trigger-frequency distribution, high-scoring comments, common audience words, and an interactive single-comment classifier. |
+| **Experiments** | Statistical verdicts, adjusted significance, effect-size comparisons, configurable group/metric exploration, full test results, and a sample-size planner. |
+| **Strategy** | A ranked next-week content plan with predicted Viral Coefficient ranges, rationale, feature importance, and a CSV download. |
+| **Trends** | Topic-keyword status, recent growth, current interest, four-week forecast values, and historical-versus-forecast charts. |
+| **Data & Model Quality** | Data quality checks, NLP evaluation metrics, confusion matrix, model error examples, and downloads for posts, comments, and the strategy report. |
 
 ## Screenshots and Visual Showcase
 
-The source archive does **not** include captured screenshots of the running dashboard. Capture the real application after completing the [installation and execution](#installation-and-execution) steps, then save the images in the exact folder shown below.
-
-### Screenshot folder location
-
-Create or use this folder relative to the repository root:
+The screenshot files belong in **`docs/screenshots/`**, relative to the repository root. The image paths below use the filenames present in the project's screenshot folder:
 
 ```text
 docs/
 └── screenshots/
-    ├── 01-overview.png
-    ├── 02-virality-growth.png
-    ├── 03-sentiment-nlp.png
-    ├── 04-experiments.png
-    ├── 05-strategy.png
-    ├── 06-trends.png
-    └── 07-data-model-quality.png
+    ├── overview.png
+    ├── virality-growth.png
+    ├── sentiment-nlp.png
+    ├── experiments.png
+    ├── strategy.png
+    ├── trends.png
+    └── data-quality.png
 ```
 
-### \## 📸 Dashboard Gallery
+### Dashboard Gallery
 
-### 
+Explore the key modules of the Social Engagement Analytics Platform through the following application screenshots.
 
-### Explore the key modules of the Social Engagement Analytics Platform through the following application screenshots.
+#### 01 — Dashboard Overview
 
-### 
+![Overview Dashboard](docs/screenshots/overview.png)
 
-### \### 01 — Dashboard Overview
+#### 02 — Virality and Growth Analytics
 
-### 
+![Virality and Growth](docs/screenshots/virality-growth.png)
 
-### !\[Overview Dashboard](docs/screenshots/overview.png)
+#### 03 — Sentiment Analysis and NLP
 
-### 
+![Sentiment and NLP](docs/screenshots/sentiment-nlp.png)
 
-### \### 02 — Virality and Growth Analytics
+#### 04 — Statistical Experiments and A/B Testing
 
-### 
+![Statistical Experiments](docs/screenshots/experiments.png)
 
-### !\[Virality and Growth](docs/screenshots/virality-growth.png)
+#### 05 — Content Strategy and Recommendations
 
-### 
+![Content Strategy](docs/screenshots/strategy.png)
 
-### \### 03 — Sentiment Analysis and NLP
+#### 06 — Trend Analysis and Forecasting
 
-### 
+![Trend Analysis](docs/screenshots/trends.png)
 
-### !\[Sentiment and NLP](docs/screenshots/sentiment-nlp.png)
+#### 07 — Data and Model Quality
 
-### 
+![Data and Model Quality](docs/screenshots/data-quality.png)
 
-### \### 04 — Statistical Experiments and A/B Testing
-
-### 
-
-### !\[Statistical Experiments](docs/screenshots/experiments.png)
-
-### 
-
-### \### 05 — Content Strategy and Recommendations
-
-### 
-
-### !\[Content Strategy](docs/screenshots/strategy.png)
-
-### 
-
-### \### 06 — Trend Analysis and Forecasting
-
-### 
-
-### !\[Trend Analysis](docs/screenshots/trends.png)
-
-### 
-
-### \### 07 — Data and Model Quality
-
-### 
-
-!\[Data and Model Quality](docs/screenshots/data-quality.png)
-
----
-
-### How to add screenshots
+### How to Add or Replace Screenshots
 
 1. Run the dashboard locally using the commands in [Installation and Execution](#installation-and-execution).
 2. Open the local Streamlit address printed in the terminal (normally `http://localhost:8501`).
-3. Navigate to each dashboard section and set useful filters so that the charts and tables contain visible data.
+3. Navigate to each dashboard section and set useful filters so the charts and tables contain visible data.
 4. Capture the application using Windows Snipping Tool (`Win + Shift + S`) or an equivalent screenshot utility.
-5. Save each image using the exact filename above inside `docs/screenshots/`.
+5. Save each image using the exact filename listed above inside `docs/screenshots/`.
 6. Review the images before publishing. Hide API keys, access tokens, private account identifiers, and identifiable user comments.
 7. Stage and push the image files with Git. The relative Markdown image paths above will then resolve automatically on GitHub.
 
-Recommended screenshot quality: capture the full dashboard content area at a readable desktop resolution, keep the browser zoom consistent, and avoid including unrelated windows or personal desktop information.
+**Recommended screenshot quality:** capture the full dashboard content area at a readable desktop resolution, keep browser zoom consistent, and avoid including unrelated windows or personal desktop information.
 
 ## System Architecture
 
@@ -236,43 +202,43 @@ The project follows a modular pipeline architecture. Data sources feed a single 
 
 ```mermaid
 flowchart TD
-    A\\\\\\\[Data Sources] --> B{Selected Source}
-    B --> C\\\\\\\[Demo Data Generator]
-    B --> D\\\\\\\[CSV Import]
-    B --> E\\\\\\\[Instagram Graph API]
-    B --> F\\\\\\\[YouTube Data API v3]
-    C --> G\\\\\\\[run\\\\\\\_pipeline.py]
+    A[Data Sources] --> B{Selected Source}
+    B --> C[Demo Data Generator]
+    B --> D[CSV Import]
+    B --> E[Instagram Graph API]
+    B --> F[YouTube Data API v3]
+    C --> G[run_pipeline.py]
     D --> G
     E --> G
     F --> G
-    G --> H\\\\\\\[Schema Normalisation and Quality Checks]
-    H --> I\\\\\\\[Comment NLP and Evaluation]
-    H --> J\\\\\\\[Viral Coefficient and Topic Analysis]
-    I --> K\\\\\\\[A/B Testing]
+    G --> H[Schema Normalisation and Quality Checks]
+    H --> I[Comment NLP and Evaluation]
+    H --> J[Viral Coefficient and Topic Analysis]
+    I --> K[A/B Testing]
     J --> K
-    K --> L\\\\\\\[Gradient Boosting Recommender]
-    L --> M\\\\\\\[Trend Analysis and Forecasting]
-    M --> N\\\\\\\[SQLite Database and CSV Outputs]
-    N --> O\\\\\\\[Streamlit Dashboard]
-    N --> P\\\\\\\[Markdown Strategy Report]
+    K --> L[Gradient Boosting Recommender]
+    L --> M[Trend Analysis and Forecasting]
+    M --> N[SQLite Database and CSV Outputs]
+    N --> O[Streamlit Dashboard]
+    N --> P[Markdown Strategy Report]
 ```
 
-### Component responsibilities
+### Component Responsibilities
 
-|Component|Responsibility|
-|-|-|
-|`run\\\\\\\_pipeline.py`|Parses CLI arguments, selects a data source, runs the analytics sequence, writes database tables and CSV outputs, and creates the strategy report.|
-|`src/collector.py`|Retrieves permitted platform data or loads user-provided CSV files.|
-|`src/data\\\\\\\_generator.py`|Creates reproducible synthetic posts, comments, and trend histories.|
-|`src/utils.py`|Normalises input records and derives topic, format, weekday, hour, and time-slot fields.|
-|`src/sentiment.py`|Calculates polarity and relatability features for comments and aggregates comment signals to posts.|
-|`src/virality.py`|Calculates the custom Viral Coefficient, ranks topics, and tests topic-level differences and growth association.|
-|`src/ab\\\\\\\_testing.py`|Runs group comparisons, estimates effect sizes and bootstrap intervals, and applies false-discovery-rate correction.|
-|`src/recommender.py`|Fits the Gradient Boosting model, scores candidate content combinations, and selects a balanced weekly plan.|
-|`src/trends.py`|Analyses keyword momentum and creates four-week damped-Holt forecasts.|
-|`src/db.py`|Writes and reads analytical tables through SQLite by default, with an optional SQLAlchemy database connection.|
-|`src/report.py`|Produces the Markdown strategy report.|
-|`app/dashboard.py`|Loads persisted tables and renders the seven-section Streamlit user interface.|
+| Component | Responsibility |
+|---|---|
+| `run_pipeline.py` | Parses CLI arguments, selects a data source, runs the analytics sequence, writes database tables and CSV outputs, and creates the strategy report. |
+| `src/collector.py` | Retrieves permitted platform data or loads user-provided CSV files. |
+| `src/data_generator.py` | Creates reproducible synthetic posts, comments, and trend histories. |
+| `src/utils.py` | Normalises input records and derives topic, format, weekday, hour, and time-slot fields. |
+| `src/sentiment.py` | Calculates polarity and relatability features for comments and aggregates comment signals to posts. |
+| `src/virality.py` | Calculates the custom Viral Coefficient, ranks topics, and tests topic-level differences and growth association. |
+| `src/ab_testing.py` | Runs group comparisons, estimates effect sizes and bootstrap intervals, and applies false-discovery-rate correction. |
+| `src/recommender.py` | Fits the Gradient Boosting model, scores candidate content combinations, and selects a balanced weekly plan. |
+| `src/trends.py` | Analyses keyword momentum and creates four-week damped-Holt forecasts. |
+| `src/db.py` | Writes and reads analytical tables through SQLite by default, with an optional SQLAlchemy database connection. |
+| `src/report.py` | Produces the Markdown strategy report. |
+| `app/dashboard.py` | Loads persisted tables and renders the seven-section Streamlit user interface. |
 
 ## End-to-End Data Flow
 
@@ -290,184 +256,182 @@ flowchart TD
 
 ## Technology Stack
 
-|Category|Technologies|
-|-|-|
-|Language|Python|
-|Application framework|Streamlit|
-|Data manipulation|Pandas, NumPy|
-|Statistical analysis|SciPy|
-|Machine learning|scikit-learn, Gradient Boosting Regressor, Logistic Regression|
-|Natural language processing|NLTK VADER (when available), TextBlob fallback, TF-IDF|
-|Visualisation|Plotly Express, Plotly Graph Objects|
-|Database|SQLite by default; optional SQLAlchemy-backed database URL|
-|API integration|Requests, Instagram Graph API, YouTube Data API v3|
-|Configuration|`python-dotenv`, `.env` file|
-|Testing|pytest|
-|Optional trend retrieval|`pytrends`|
+| Category | Technologies |
+|---|---|
+| Language | Python |
+| Application framework | Streamlit |
+| Data manipulation | Pandas, NumPy |
+| Statistical analysis | SciPy |
+| Machine learning | scikit-learn, Gradient Boosting Regressor, Logistic Regression |
+| Natural language processing | NLTK VADER (when available), TextBlob fallback, TF-IDF |
+| Visualisation | Plotly Express, Plotly Graph Objects |
+| Database | SQLite by default; optional SQLAlchemy-backed database URL |
+| API integration | Requests, Instagram Graph API, YouTube Data API v3 |
+| Configuration | `python-dotenv`, `.env` file |
+| Testing | pytest |
+| Optional trend retrieval | `pytrends` |
 
 ## Repository Structure
 
 ```text
-data-driven-social-engagement-initiative/
-│
-├── app/
-│   ├── dashboard.py              # Seven-section Streamlit dashboard
-│   └── style.py                  # Dashboard CSS, palette and Plotly styling
-│
-├── src/
-│   ├── \\\\\\\_\\\\\\\_init\\\\\\\_\\\\\\\_.py
-│   ├── collector.py              # Demo, CSV, Instagram and YouTube ingestion
-│   ├── data\\\\\\\_generator.py         # Synthetic post, comment and trend data
-│   ├── utils.py                  # Schema normalisation and feature derivation
-│   ├── sentiment.py              # Comment polarity and relatability analysis
-│   ├── evaluate\\\\\\\_nlp.py           # Rule-based and TF-IDF model evaluation
-│   ├── virality.py               # Viral Coefficient and topic analysis
-│   ├── ab\\\\\\\_testing.py             # Statistical experiment framework
-│   ├── recommender.py             # Gradient Boosting content recommender
-│   ├── trends.py                 # Topic trend analysis and forecasting
-│   ├── db.py                     # SQLite / optional SQLAlchemy persistence
-│   └── report.py                 # Markdown strategy report generation
-│
-├── data/
-│   ├── templates/
-│   │   ├── posts\\\\\\\_template.csv    # Input template for post-level data
-│   │   └── comments\\\\\\\_template.csv # Input template for comment-level data
-│   └── labeled\\\\\\\_comments.csv      # Hand-labelled NLP evaluation examples
-│
-├── docs/
-│   └── screenshots/              # Add the seven dashboard screenshots here
-│
-├── content\\\\\\\_series/
-│   └── content\\\\\\\_series.md         # 12-episode, four-week example content plan
-│
-├── reports/
-│   └── .gitkeep                  # Generated strategy report is created at runtime
-│
-├── tests/
-│   └── test\\\\\\\_core.py              # Core analytics and helper tests
-│
-├── .streamlit/
-│   └── config.toml               # Dark theme and Streamlit client settings
-│
-├── .env.example                  # Blank environment-variable template
-├── .gitignore                    # Excludes credentials, environments and generated data
-├── config.py                     # Paths, random seed, alpha and analytical weights
-├── requirements.txt              # Required Python packages
-├── run\\\\\\\_pipeline.py               # Main pipeline entry point
-├── start.bat                     # Windows setup and launch helper
-└── start.sh                      # macOS/Linux setup and launch helper
+ data-driven-social-engagement-initiative/
+ │
+ ├── app/
+ │   ├── dashboard.py              # Seven-section Streamlit dashboard
+ │   └── style.py                  # Dashboard CSS, palette and Plotly styling
+ │
+ ├── src/
+ │   ├── __init__.py
+ │   ├── collector.py              # Demo, CSV, Instagram and YouTube ingestion
+ │   ├── data_generator.py         # Synthetic post, comment and trend data
+ │   ├── utils.py                  # Schema normalisation and feature derivation
+ │   ├── sentiment.py              # Comment polarity and relatability analysis
+ │   ├── evaluate_nlp.py            # Rule-based and TF-IDF model evaluation
+ │   ├── virality.py               # Viral Coefficient and topic analysis
+ │   ├── ab_testing.py              # Statistical experiment framework
+ │   ├── recommender.py             # Gradient Boosting content recommender
+ │   ├── trends.py                 # Topic trend analysis and forecasting
+ │   ├── db.py                     # SQLite / optional SQLAlchemy persistence
+ │   └── report.py                 # Markdown strategy report generation
+ │
+ ├── data/
+ │   ├── templates/
+ │   │   ├── posts_template.csv    # Input template for post-level data
+ │   │   └── comments_template.csv # Input template for comment-level data
+ │   └── labeled_comments.csv      # Hand-labelled NLP evaluation examples
+ │
+ ├── docs/
+ │   └── screenshots/              # Seven dashboard screenshots for this README
+ │
+ ├── content_series/
+ │   └── content_series.md          # 12-episode, four-week example content plan
+ │
+ ├── reports/
+ │   └── .gitkeep                   # Generated strategy report is created at runtime
+ │
+ ├── tests/
+ │   └── test_core.py               # Core analytics and helper tests
+ │
+ ├── .streamlit/
+ │   └── config.toml                # Dark theme and Streamlit client settings
+ │
+ ├── .env.example                   # Blank environment-variable template
+ ├── .gitignore                     # Excludes credentials, environments and generated data
+ ├── config.py                      # Paths, random seed, alpha and analytical weights
+ ├── requirements.txt               # Required Python packages
+ ├── run_pipeline.py                # Main pipeline entry point
+ ├── start.bat                      # Windows setup and launch helper
+ └── start.sh                       # macOS/Linux setup and launch helper
 ```
 
 Generated databases, derived data exports, and the strategy report are created when the pipeline runs. They are intentionally excluded from version control by `.gitignore`.
 
 ## Analytics and Methodology
 
-### 1\. Content Data Normalisation
+### 1. Content Data Normalisation
 
-`src/utils.py` standardises post-level data before the analytical modules consume it.
+`src/utils.py` standardises post-level data before the analytical modules consume it. It derives or normalises:
 
-It derives or normalises:
-
-* A post identifier when one is not supplied.
-* Topic labels from caption keywords when a topic is absent.
-* Caption style as `Question`, `Listicle`, or `Story` when it is not supplied.
-* Video format as `Short` for videos up to and including 45 seconds, otherwise `Long`.
-* Hour, weekday, week-start, and posting-time slot (`Morning`, `Afternoon`, `Evening`, or `Night`).
-* Numeric engagement columns and retention values.
+- A post identifier when one is not supplied.
+- Topic labels from caption keywords when a topic is absent.
+- Caption style as `Question`, `Listicle`, or `Story` when it is not supplied.
+- Video format as `Short` for videos up to and including 45 seconds, otherwise `Long`.
+- Hour, weekday, week-start, and posting-time slot (`Morning`, `Afternoon`, `Evening`, or `Night`).
+- Numeric engagement columns and retention values.
 
 Missing numeric engagement fields receive defaults in the normalisation function. Missing retention is filled using the median available retention value, or `0.5` when no usable values exist. Views are clipped to a minimum of one to avoid division by zero in downstream ratios.
 
-### 2\. Virality Scoring
+### 2. Virality Scoring
 
 The project calculates a custom **Viral Coefficient (VC)**. Shares and saves receive larger weights than likes because the score is designed to prioritise higher-intent engagement actions.
 
 The implementation uses:
 
 \[
-VC = 100 \\times \\frac{5S + 4V + 2C + 0.5L}{\\text{Views}} \\times (0.5 + R)
-]
+VC = 100 \times \frac{5S + 4V + 2C + 0.5L}{\text{Views}} \times (0.5 + R)
+\]
 
 Where:
 
-|Symbol|Meaning|Weight|
-|-|-|-:|
-|`S`|Shares|5.0|
-|`V`|Saves|4.0|
-|`C`|Comment count|2.0|
-|`L`|Likes|0.5|
-|`R`|Retention rate, represented as a fraction from 0 to 1|Multiplier|
+| Symbol | Meaning | Weight |
+|---|---|---:|
+| `S` | Shares | 5.0 |
+| `V` | Saves | 4.0 |
+| `C` | Comment count | 2.0 |
+| `L` | Likes | 0.5 |
+| `R` | Retention rate, represented as a fraction from 0 to 1 | Multiplier |
 
 The weights are configurable in `config.py` under `WEIGHTS`.
 
 Additional calculated measures include:
 
-* **Engagement rate:** `(likes + comments + shares + saves) / views × 100`.
-* **Save-to-share ratio:** `saves / shares` (undefined when shares are zero).
-* **Topic summary:** mean Viral Coefficient, bootstrap 95% interval, average shares/saves, save-to-share ratio, follower gains, and relatable-comment percentage.
-* **Topic difference test:** Kruskal–Wallis test across topic groups with at least three observations.
-* **Virality-growth association:** Spearman rank correlation between Viral Coefficient and followers gained.
+- **Engagement rate:** `(likes + comments + shares + saves) / views × 100`.
+- **Save-to-share ratio:** `saves / shares` (undefined when shares are zero).
+- **Topic summary:** mean Viral Coefficient, bootstrap 95% interval, average shares/saves, save-to-share ratio, follower gains, and relatable-comment percentage.
+- **Topic difference test:** Kruskal–Wallis test across topic groups with at least three observations.
+- **Virality-growth association:** Spearman rank correlation between Viral Coefficient and followers gained.
 
 > The Viral Coefficient is a project-defined analytical score. It is not an official metric published by Instagram, YouTube, or another platform, and its numeric scale should not be compared directly with an unrelated platform's proprietary score.
 
-### 3\. Comment Relatability and NLP
+### 3. Comment Relatability and NLP
 
 `src/sentiment.py` analyses each comment using weighted linguistic trigger groups and a polarity score.
 
 The trigger families are:
 
-|Trigger family|Purpose|Weight|
-|-|-|-:|
-|Identification|Language indicating that the commenter recognises themselves in the content|1.0|
-|Problem awareness|Language indicating recognition of a previously unspoken or shared problem|1.0|
-|Need / save intent|Language indicating a desire to save or revisit the content|0.7|
-|Share intent|Language indicating an intention to send or share the content|0.7|
-|Emotion words|Selected emotion and experience-related terms|0.4|
+| Trigger family | Purpose | Weight |
+|---|---|---:|
+| Identification | Language indicating that the commenter recognises themselves in the content | 1.0 |
+| Problem awareness | Language indicating recognition of a previously unspoken or shared problem | 1.0 |
+| Need / save intent | Language indicating a desire to save or revisit the content | 0.7 |
+| Share intent | Language indicating an intention to send or share the content | 0.7 |
+| Emotion words | Selected emotion and experience-related terms | 0.4 |
 
 The implementation adds the weights of the trigger families that appear in a comment, scales the total to a score between 0 and 1, and applies a threshold of `0.6`:
 
-* `Relatable` — score is at least `0.6`.
-* `Neutral` — score is below `0.6` or a configured negation phrase is detected.
+- **Relatable:** score is at least `0.6`.
+- **Neutral:** score is below `0.6` or a configured negation phrase is detected.
 
 For polarity, the code attempts to use NLTK VADER first, then TextBlob, then a small built-in positive/negative word lexicon if those engines are unavailable. The selected polarity value is stored alongside the relatability score and trigger hits.
 
-`src/evaluate\\\\\\\_nlp.py` compares two approaches using `data/labeled\\\\\\\_comments.csv`:
+`src/evaluate_nlp.py` compares two approaches using `data/labeled_comments.csv`:
 
-1. The rule-based trigger method, evaluated against the full labelled file. The trigger list was tuned while reviewing this labelled set, so its reported performance may be optimistic.
-2. A TF-IDF vectorizer with unigram/bigram features and Logistic Regression, evaluated using stratified five-fold cross-validation.
+1. **Rule-based trigger method**, evaluated against the full labelled file. The trigger list was tuned while reviewing this labelled set, so its reported performance may be optimistic.
+2. **TF-IDF + Logistic Regression**, evaluated using stratified five-fold cross-validation.
 
 The dashboard exposes accuracy, precision, recall, F1, confusion-matrix information, and rule-based error examples. These results should be interpreted in light of the small labelled evaluation set.
 
-### 4\. Statistical Experiment Analysis
+### 4. Statistical Experiment Analysis
 
-`src/ab\\\\\\\_testing.py` compares performance across four content attributes:
+`src/ab_testing.py` compares performance across four content attributes:
 
-* Format: Short vs Long.
-* Hook: Visual vs Text.
-* Caption style.
-* Posting time slot.
+- Format: Short vs Long.
+- Hook: Visual vs Text.
+- Caption style.
+- Posting time slot.
 
 The analysed metrics are Viral Coefficient, retention rate, followers gained, and relatable-comment percentage, when available.
 
-|Group configuration|Primary test|Additional analysis|
-|-|-|-|
-|Two groups|Mann–Whitney U|Welch independent-samples t-test, Cohen's d, bootstrap 95% interval of the mean difference|
-|Three or more groups|Kruskal–Wallis|One-way ANOVA and epsilon-squared effect-size estimate|
+| Group configuration | Primary test | Additional analysis |
+|---|---|---|
+| Two groups | Mann–Whitney U | Welch independent-samples t-test, Cohen's d, bootstrap 95% interval of the mean difference |
+| Three or more groups | Kruskal–Wallis | One-way ANOVA and epsilon-squared effect-size estimate |
 
-The framework then applies the **Benjamini–Hochberg false-discovery-rate correction** across the primary p-values. The configured significance threshold is `ALPHA = 0.05` in `config.py`.
+The framework then applies the Benjamini–Hochberg false-discovery-rate correction across the primary p-values. The configured significance threshold is `ALPHA = 0.05` in `config.py`.
 
 A sample-size helper estimates the approximate number of posts per group for a target Cohen's d, two-sided alpha, and statistical power.
 
 **Interpretation warning:** These comparisons use historical content records. Unless the content variants were assigned through a properly randomised experiment, observed differences are associations and do not prove that a format, hook, caption style, or posting time caused the outcome.
 
-### 5\. Machine-Learning Recommendations
+### 5. Machine-Learning Recommendations
 
 `src/recommender.py` builds a `GradientBoostingRegressor` to estimate log-transformed Viral Coefficient from:
 
-* Topic.
-* Hook type.
-* Caption style.
-* Posting-time slot.
-* Video length in seconds.
+- Topic.
+- Hook type.
+- Caption style.
+- Posting-time slot.
+- Video length in seconds.
 
 Categorical variables are one-hot encoded. The model uses cross-validated predictions to estimate residual spread and reports a cross-validated R² value. It then scores a candidate grid of topic, hook, caption-style, time-slot, and video-length combinations.
 
@@ -482,127 +446,127 @@ The recommendation process:
 
 The output is a decision-support ranking, not a guarantee of future performance. Model quality depends on the amount, representativeness, and consistency of the input data. The reported P10–P90 range is a residual-based approximation rather than a formally calibrated prediction interval.
 
-### 6\. Trend Detection and Forecasting
+### 6. Trend Detection and Forecasting
 
 `src/trends.py` processes weekly interest values for configured keywords and maps each keyword to a project topic.
 
 It calculates:
 
-* Recent four-week average interest.
-* Previous four-week average interest.
-* Percentage growth between the two windows.
-* A recent linear slope.
-* A four-week forecast from a damped Holt level-and-trend method.
+- Recent four-week average interest.
+- Previous four-week average interest.
+- Percentage growth between the two windows.
+- A recent linear slope.
+- A four-week forecast from a damped Holt level-and-trend method.
 
 The status rules in the implementation are:
 
-|Status|Rule|
-|-|-|
-|`Emerging (act now)`|Recent growth is above 15%, slope is positive, and the recent average remains below the mainstream threshold of 60.|
-|`Rising (mainstream)`|Recent growth is above 15% and slope is positive, but the topic does not satisfy the emerging condition.|
-|`Declining`|Recent growth is below -10%.|
-|`Stable`|None of the above conditions apply.|
+| Status | Rule |
+|---|---|
+| `Emerging (act now)` | Recent growth is above 15%, slope is positive, and the recent average remains below the mainstream threshold of 60. |
+| `Rising (mainstream)` | Recent growth is above 15% and slope is positive, but the topic does not satisfy the emerging condition. |
+| `Declining` | Recent growth is below -10%. |
+| `Stable` | None of the above conditions apply. |
 
 The four-week forecast is clipped to the 0–100 interest scale. Demo mode uses simulated trend histories. The optional live mode uses `pytrends`, an unofficial integration that may be rate-limited or unavailable.
 
 ## Supported Data Sources
 
-|Source|Invocation|Credentials|Notes|
-|-|-|-|-|
-|Synthetic demo|`--source demo` (default)|Not required|Generates synthetic posts, comments, and trend data.|
-|CSV files|`--source csv`|Not required|Uses the included column templates; comments are optional.|
-|Instagram|`--source instagram`|Instagram Graph API access token and user ID|Intended for an eligible Business/Creator account with the required permissions.|
-|YouTube|`--source youtube`|YouTube Data API key and channel ID|Retrieves public video statistics and accessible top-level comments. Some metrics used by the custom score are not exposed by the public API.|
-|Google Trends|`--live-trends`|No API key in this project|Optional `pytrends` integration; unofficial and subject to availability/rate limits.|
+| Source | Invocation | Credentials | Notes |
+|---|---|---|---|
+| Synthetic demo | `--source demo` (default) | Not required | Generates synthetic posts, comments, and trend data. |
+| CSV files | `--source csv` | Not required | Uses the included column templates; comments are optional. |
+| Instagram | `--source instagram` | Instagram Graph API access token and user ID | Intended for an eligible Business/Creator account with the required permissions. |
+| YouTube | `--source youtube` | YouTube Data API key and channel ID | Retrieves public video statistics and accessible top-level comments. Some metrics used by the custom score are not exposed by the public API. |
+| Google Trends | `--live-trends` | No API key in this project | Optional `pytrends` integration; unofficial and subject to availability/rate limits. |
 
-The collector uses official platform APIs rather than browser scraping. The Instagram Graph API base URL is currently defined as Graph API **v19.0** in `src/collector.py`; verify the supported API version and required permissions against Meta's current documentation before live use.
+The collector uses official platform APIs rather than browser scraping. The Instagram Graph API base URL is currently defined as Graph API v19.0 in `src/collector.py`; verify the supported API version and required permissions against Meta's current documentation before live use.
 
 ## Dataset and Data Dictionary
 
-### Included reference data
+### Included Reference Data
 
-* `data/labeled\\\\\\\_comments.csv` contains 89 labelled examples used by the NLP evaluation routine.
-* `data/templates/posts\\\\\\\_template.csv` provides a reference schema and sample rows for post-level CSV input.
-* `data/templates/comments\\\\\\\_template.csv` provides a reference schema and sample rows for comment-level CSV input.
-* Demo mode generates 120 posts by default and creates associated comments and a 26-week simulated trend history. The number of generated posts can be changed through `--n-posts`.
+- `data/labeled_comments.csv` contains 89 labelled examples used by the NLP evaluation routine.
+- `data/templates/posts_template.csv` provides a reference schema and sample rows for post-level CSV input.
+- `data/templates/comments_template.csv` provides a reference schema and sample rows for comment-level CSV input.
+- Demo mode generates 120 posts by default and creates associated comments and a 26-week simulated trend history. The number of generated posts can be changed through `--n-posts`.
 
 The generator deliberately embeds differences across topics, formats, hooks, and posting times so that the analysis modules have patterns to discover. This is useful for demonstrating the workflow, but it also means demo findings are not independent real-world evidence.
 
-### Post-level input fields
+### Post-Level Input Fields
 
-The reference file is `data/templates/posts\\\\\\\_template.csv`.
+The reference file is `data/templates/posts_template.csv`.
 
-|Column|Description|Guidance|
-|-|-|-|
-|`post\\\\\\\_id`|Unique post identifier|Strongly recommended, especially when importing comments.|
-|`platform`|Platform/source label|Example: `instagram` or `youtube`.|
-|`caption`|Caption or text associated with the content|Used for topic/caption inference when labels are not supplied.|
-|`topic`|Topic classification|Optional; inferred from configured keywords when absent.|
-|`hook`|Hook type|Example: `Visual` or `Text`; defaults to `Unknown` when absent.|
-|`caption\\\\\\\_style`|Caption style|Example: `Question`, `Story`, or `Listicle`; inferred when absent.|
-|`video\\\\\\\_length\\\\\\\_sec`|Video duration in seconds|Numeric; defaults to 30 when absent.|
-|`posted\\\\\\\_at`|Publication timestamp|Required for time-based features; use a parseable date/time.|
-|`views`|Views or reach proxy|Numeric; defaults to zero and is clipped to at least one during normalisation.|
-|`likes`|Likes|Numeric; defaults to zero.|
-|`comments\\\\\\\_count`|Comment count reported for the post|Numeric; defaults to zero.|
-|`shares`|Shares|Numeric; defaults to zero.|
-|`saves`|Saves|Numeric; defaults to zero.|
-|`retention\\\\\\\_rate`|Retention value|Use a fraction from 0 to 1 (for example, `0.64` for 64%); missing values are imputed.|
-|`followers\\\\\\\_gained`|Follower count attributed to the post|Numeric; defaults to zero.|
+| Column | Description | Guidance |
+|---|---|---|
+| `post_id` | Unique post identifier | Strongly recommended, especially when importing comments. |
+| `platform` | Platform/source label | Example: `instagram` or `youtube`. |
+| `caption` | Caption or text associated with the content | Used for topic/caption inference when labels are not supplied. |
+| `topic` | Topic classification | Optional; inferred from configured keywords when absent. |
+| `hook` | Hook type | Example: `Visual` or `Text`; defaults to `Unknown` when absent. |
+| `caption_style` | Caption style | Example: `Question`, `Story`, or `Listicle`; inferred when absent. |
+| `video_length_sec` | Video duration in seconds | Numeric; defaults to 30 when absent. |
+| `posted_at` | Publication timestamp | Required for time-based features; use a parseable date/time. |
+| `views` | Views or reach proxy | Numeric; defaults to zero and is clipped to at least one during normalisation. |
+| `likes` | Likes | Numeric; defaults to zero. |
+| `comments_count` | Comment count reported for the post | Numeric; defaults to zero. |
+| `shares` | Shares | Numeric; defaults to zero. |
+| `saves` | Saves | Numeric; defaults to zero. |
+| `retention_rate` | Retention value | Use a fraction from 0 to 1 (for example, `0.64` for 64%); missing values are imputed. |
+| `followers_gained` | Follower count attributed to the post | Numeric; defaults to zero. |
 
-### Comment-level input fields
+### Comment-Level Input Fields
 
-The reference file is `data/templates/comments\\\\\\\_template.csv`.
+The reference file is `data/templates/comments_template.csv`.
 
-|Column|Description|Guidance|
-|-|-|-|
-|`comment\\\\\\\_id`|Unique comment identifier|Recommended for traceability.|
-|`post\\\\\\\_id`|Parent post identifier|Must match the related post ID to aggregate comment features to posts.|
-|`text`|Comment text|Required for NLP tagging.|
-|`like\\\\\\\_count`|Likes received by the comment|Numeric; used in dashboard sorting.|
-|`commented\\\\\\\_at`|Comment timestamp|Recommended for auditability and future time-based analysis.|
+| Column | Description | Guidance |
+|---|---|---|
+| `comment_id` | Unique comment identifier | Recommended for traceability. |
+| `post_id` | Parent post identifier | Must match the related post ID to aggregate comment features to posts. |
+| `text` | Comment text | Required for NLP tagging. |
+| `like_count` | Likes received by the comment | Numeric; used in dashboard sorting. |
+| `commented_at` | Comment timestamp | Recommended for auditability and future time-based analysis. |
 
-### Input preparation guidance
+### Input Preparation Guidance
 
-* Keep one post per row and one comment per row.
-* Keep IDs stable and consistent across the post and comment files.
-* Use parseable timestamps (for example, `2026-09-01 20:00`).
-* Store numeric counts as numbers, not strings with commas or units.
-* Store retention as a fraction between 0 and 1, not as a percentage between 0 and 100.
-* Do not include private messages, personal identifiers, or data you do not have permission to process.
+- Keep one post per row and one comment per row.
+- Keep IDs stable and consistent across the post and comment files.
+- Use parseable timestamps (for example, `2026-09-01 20:00`).
+- Store numeric counts as numbers, not strings with commas or units.
+- Store retention as a fraction between 0 and 1, not as a percentage between 0 and 100.
+- Do not include private messages, personal identifiers, or data you do not have permission to process.
 
 ## Generated Outputs
 
-Running `python run\\\\\\\_pipeline.py` creates or replaces the following local outputs:
+Running `python run_pipeline.py` creates or replaces the following local outputs:
 
-|Output|Purpose|
-|-|-|
-|`data/engagement.db`|SQLite database containing the analysis tables.|
-|`data/posts.csv`|Normalised and enriched post records.|
-|`data/comments.csv`|Tagged comment records.|
-|`data/topic\\\\\\\_summary.csv`|Topic-level virality summaries and confidence intervals.|
-|`data/ab\\\\\\\_results.csv`|Statistical experiment comparisons and adjusted p-values.|
-|`data/recommendations.csv`|Ranked weekly content recommendations.|
-|`data/trends.csv`|Trend-interest history.|
-|`data/trend\\\\\\\_analysis.csv`|Keyword growth, slope, status, and four-week forecast summary.|
-|`data/trend\\\\\\\_forecast.csv`|Four-week forecast rows by keyword.|
-|`data/feature\\\\\\\_importance.csv`|Top recommender feature importances.|
-|`data/data\\\\\\\_quality.csv`|Basic ingestion and data-quality checks.|
-|`data/nlp\\\\\\\_metrics.csv`|NLP model evaluation metrics.|
-|`data/nlp\\\\\\\_confusion.csv`|Rule-based NLP confusion-matrix values.|
-|`data/nlp\\\\\\\_errors.csv`|Labelled examples misclassified by the rule-based method.|
-|`data/structured\\\\\\\_dataset\\\\\\\_posts.csv`|Enriched post-level analysis dataset.|
-|`data/structured\\\\\\\_dataset\\\\\\\_comments.csv`|Enriched comment-level analysis dataset.|
-|`reports/strategy\\\\\\\_report.md`|Generated Markdown summary of findings and recommendations.|
+| Output | Purpose |
+|---|---|
+| `data/engagement.db` | SQLite database containing the analysis tables. |
+| `data/posts.csv` | Normalised and enriched post records. |
+| `data/comments.csv` | Tagged comment records. |
+| `data/topic_summary.csv` | Topic-level virality summaries and confidence intervals. |
+| `data/ab_results.csv` | Statistical experiment comparisons and adjusted p-values. |
+| `data/recommendations.csv` | Ranked weekly content recommendations. |
+| `data/trends.csv` | Trend-interest history. |
+| `data/trend_analysis.csv` | Keyword growth, slope, status, and four-week forecast summary. |
+| `data/trend_forecast.csv` | Four-week forecast rows by keyword. |
+| `data/feature_importance.csv` | Top recommender feature importances. |
+| `data/data_quality.csv` | Basic ingestion and data-quality checks. |
+| `data/nlp_metrics.csv` | NLP model evaluation metrics. |
+| `data/nlp_confusion.csv` | Rule-based NLP confusion-matrix values. |
+| `data/nlp_errors.csv` | Labelled examples misclassified by the rule-based method. |
+| `data/structured_dataset_posts.csv` | Enriched post-level analysis dataset. |
+| `data/structured_dataset_comments.csv` | Enriched comment-level analysis dataset. |
+| `reports/strategy_report.md` | Generated Markdown summary of findings and recommendations. |
 
 Generated files may contain sensitive information when real data is used. They are excluded from Git by default. Keep them local unless you have reviewed and explicitly approved the data for publication.
 
 ## Prerequisites
 
-* Python **3.10 or newer** is recommended for recreating the supplied development environment; the project archive's included virtual environment was built with CPython 3.10.
-* Git, if you plan to clone or version the project.
-* An internet connection for installing packages and, when applicable, downloading the NLTK VADER lexicon or calling external APIs.
-* No separate database server is needed for the default SQLite setup.
+- **Python 3.10 or newer** is recommended for recreating the supplied development environment; the original archive's included virtual environment was built with CPython 3.10.
+- Git, if you plan to clone or version the project.
+- An internet connection for installing packages and, when applicable, downloading the NLTK VADER lexicon or calling external APIs.
+- No separate database server is needed for the default SQLite setup.
 
 The repository does not currently declare a formal Python support matrix. If you encounter package compatibility issues on a newer interpreter, try Python 3.10 in a fresh virtual environment.
 
@@ -610,17 +574,17 @@ The repository does not currently declare a formal Python support matrix. If you
 
 ### Windows (CMD)
 
-Open Command Prompt in the extracted repository root. The root is the folder that contains `run\\\\\\\_pipeline.py`, `requirements.txt`, and `config.py`.
+Open Command Prompt in the extracted repository root. The root is the folder that contains `run_pipeline.py`, `requirements.txt`, and `config.py`.
 
 ```cmd
-cd /d "C:\\\\\\\\Projects\\\\\\\\data-driven-social-engagement-initiative"
+cd /d "C:\Projects\data-driven-social-engagement-initiative"
 ```
 
 Create and activate an isolated environment:
 
 ```cmd
 py -3.10 -m venv .venv
-.venv\\\\\\\\Scripts\\\\\\\\activate
+.venv\Scripts\activate
 ```
 
 Upgrade pip and install the dependencies:
@@ -633,7 +597,7 @@ python -m pip install -r requirements.txt
 Run the complete demo pipeline:
 
 ```cmd
-python run\\\\\\\_pipeline.py
+python run_pipeline.py
 ```
 
 Start the dashboard:
@@ -660,28 +624,28 @@ python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python run\\\\\\\_pipeline.py
+python run_pipeline.py
 python -m streamlit run app/dashboard.py
 ```
 
 Open the local URL printed by Streamlit, normally `http://localhost:8501`.
 
-### Optional launcher scripts
+### Optional Launcher Scripts
 
 The repository also includes convenience launchers:
 
-* Windows: `start.bat`
-* macOS/Linux: `bash start.sh`
+- Windows: `start.bat`
+- macOS/Linux: `bash start.sh`
 
 These scripts create a `venv/` environment if it is missing, install `requirements.txt`, run the default demo pipeline, and launch the dashboard. They use a folder named `venv`, whereas the manual steps above use `.venv`; both are local environments and are excluded from Git.
 
-### First-run workflow
+### First-Run Workflow
 
 The recommended order is:
 
 1. Create and activate a virtual environment.
 2. Install dependencies.
-3. Run `python run\\\\\\\_pipeline.py` to generate the SQLite tables and local CSV outputs.
+3. Run `python run_pipeline.py` to generate the SQLite tables and local CSV outputs.
 4. Run `python -m streamlit run app/dashboard.py`.
 5. Open the local dashboard and inspect each of the seven sections.
 6. Capture screenshots and add them to `docs/screenshots/`.
@@ -691,39 +655,39 @@ The dashboard reads its analytical tables from the configured database. If the `
 
 ## Command-Line Reference
 
-`run\\\\\\\_pipeline.py` exposes the following arguments:
+`run_pipeline.py` exposes the following arguments:
 
-|Argument|Default|Description|
-|-|-|-|
-|`--source`|`demo`|Data source: `demo`, `instagram`, `youtube`, or `csv`.|
-|`--n-posts`|`120`|Number of posts to generate in demo mode.|
-|`--posts`|None|Path to the posts CSV when `--source csv` is selected.|
-|`--comments`|None|Optional path to the comments CSV when `--source csv` is selected.|
-|`--live-trends`|Off|Attempt to retrieve live trend interest through the optional `pytrends` package.|
+| Argument | Default | Description |
+|---|---|---|
+| `--source` | `demo` | Data source: `demo`, `instagram`, `youtube`, or `csv`. |
+| `--n-posts` | `120` | Number of posts to generate in demo mode. |
+| `--posts` | None | Path to the posts CSV when `--source csv` is selected. |
+| `--comments` | None | Optional path to the comments CSV when `--source csv` is selected. |
+| `--live-trends` | Off | Attempt to retrieve live trend interest through the optional `pytrends` package. |
 
 Examples:
 
 ```bash
 # Default synthetic demonstration
-python run\\\\\\\_pipeline.py
+python run_pipeline.py
 
 # Generate a larger synthetic demonstration
-python run\\\\\\\_pipeline.py --source demo --n-posts 250
+python run_pipeline.py --source demo --n-posts 250
 
 # Import post and comment CSV files
-python run\\\\\\\_pipeline.py --source csv --posts data/my\\\\\\\_posts.csv --comments data/my\\\\\\\_comments.csv
+python run_pipeline.py --source csv --posts data/my_posts.csv --comments data/my_comments.csv
 
 # Import posts only (comments are optional)
-python run\\\\\\\_pipeline.py --source csv --posts data/my\\\\\\\_posts.csv
+python run_pipeline.py --source csv --posts data/my_posts.csv
 
 # Use the configured Instagram account
-python run\\\\\\\_pipeline.py --source instagram
+python run_pipeline.py --source instagram
 
 # Use the configured YouTube channel
-python run\\\\\\\_pipeline.py --source youtube
+python run_pipeline.py --source youtube
 
 # Attempt live Google Trends collection
-python run\\\\\\\_pipeline.py --live-trends
+python run_pipeline.py --live-trends
 ```
 
 The `--live-trends` option can be combined with a selected data source. If live trend retrieval fails, the pipeline catches the exception and continues with simulated trend data.
@@ -732,27 +696,27 @@ The `--live-trends` option can be combined with a selected data source. If live 
 
 The repository includes `.env.example` as a template. Create a local `.env` file in the repository root only when you need credentials or a non-default database connection.
 
-Windows CMD:
+**Windows CMD:**
 
 ```cmd
 copy .env.example .env
 notepad .env
 ```
 
-macOS/Linux:
+**macOS/Linux:**
 
 ```bash
 cp .env.example .env
 nano .env
 ```
 
-|Variable|Required for|Description|
-|-|-|-|
-|`DB\\\\\\\_URL`|Optional database override|Defaults to a SQLite database at `data/engagement.db`.|
-|`IG\\\\\\\_ACCESS\\\\\\\_TOKEN`|Instagram source|Access token for an eligible Instagram Graph API integration.|
-|`IG\\\\\\\_USER\\\\\\\_ID`|Instagram source|Instagram user/account ID used by the collector.|
-|`YOUTUBE\\\\\\\_API\\\\\\\_KEY`|YouTube source|API key for YouTube Data API v3.|
-|`YOUTUBE\\\\\\\_CHANNEL\\\\\\\_ID`|YouTube source|Channel ID whose uploads are collected.|
+| Variable | Required for | Description |
+|---|---|---|
+| `DB_URL` | Optional database override | Defaults to a SQLite database at `data/engagement.db`. |
+| `IG_ACCESS_TOKEN` | Instagram source | Access token for an eligible Instagram Graph API integration. |
+| `IG_USER_ID` | Instagram source | Instagram user/account ID used by the collector. |
+| `YOUTUBE_API_KEY` | YouTube source | API key for YouTube Data API v3. |
+| `YOUTUBE_CHANNEL_ID` | YouTube source | Channel ID whose uploads are collected. |
 
 Demo and CSV modes do not require platform API credentials. Do not commit `.env`; only the blank `.env.example` belongs in the repository.
 
@@ -760,21 +724,21 @@ Demo and CSV modes do not require platform API credentials. Do not commit `.env`
 
 CSV mode is the simplest way to analyse exports from a social platform without configuring API access.
 
-1. Copy `data/templates/posts\\\\\\\_template.csv` and populate it with post-level records.
-2. Copy `data/templates/comments\\\\\\\_template.csv` and populate it with comments, if available.
-3. Ensure that `post\\\\\\\_id` in the comments file matches `post\\\\\\\_id` in the posts file.
+1. Copy `data/templates/posts_template.csv` and populate it with post-level records.
+2. Copy `data/templates/comments_template.csv` and populate it with comments, if available.
+3. Ensure that `post_id` in the comments file matches `post_id` in the posts file.
 4. Run the pipeline with `--source csv` and provide the file paths.
 
 Example:
 
 ```bash
-python run\\\\\\\_pipeline.py \\\\\\\\
-  --source csv \\\\\\\\
-  --posts data/my\\\\\\\_posts.csv \\\\\\\\
-  --comments data/my\\\\\\\_comments.csv
+python run_pipeline.py \
+  --source csv \
+  --posts data/my_posts.csv \
+  --comments data/my_comments.csv
 ```
 
-The comments file is optional. When it is omitted, the pipeline creates an empty comment frame with the expected columns. The posts file must include a parseable `posted\\\\\\\_at` column. `src/utils.py` supplies defaults for several other fields and derives selected features when labels are absent.
+The comments file is optional. When it is omitted, the pipeline creates an empty comment frame with the expected columns. The posts file must include a parseable `posted_at` column. `src/utils.py` supplies defaults for several other fields and derives selected features when labels are absent.
 
 ## Connecting Instagram
 
@@ -785,14 +749,14 @@ The Instagram collector is written for an account that is eligible to use the In
 3. Put the values in the local `.env` file:
 
 ```dotenv
-IG\\\\\\\_ACCESS\\\\\\\_TOKEN=your\\\\\\\_token\\\\\\\_here
-IG\\\\\\\_USER\\\\\\\_ID=your\\\\\\\_instagram\\\\\\\_user\\\\\\\_id
+IG_ACCESS_TOKEN=your_token_here
+IG_USER_ID=your_instagram_user_id
 ```
 
-4. Run:
+Run:
 
 ```bash
-python run\\\\\\\_pipeline.py --source instagram
+python run_pipeline.py --source instagram
 ```
 
 The source code requests recent media, media insights, and available comments. API access, available insights, account eligibility, token expiry, and permissions are controlled by Meta. The implementation currently uses a Graph API v19.0 base URL and should be checked against the supported version and current platform requirements before production use.
@@ -806,32 +770,32 @@ The YouTube collector uses the YouTube Data API v3.
 3. Add the values to `.env`:
 
 ```dotenv
-YOUTUBE\\\\\\\_API\\\\\\\_KEY=your\\\\\\\_api\\\\\\\_key\\\\\\\_here
-YOUTUBE\\\\\\\_CHANNEL\\\\\\\_ID=your\\\\\\\_channel\\\\\\\_id\\\\\\\_here
+YOUTUBE_API_KEY=your_api_key_here
+YOUTUBE_CHANNEL_ID=your_channel_id_here
 ```
 
-4. Run:
+Run:
 
 ```bash
-python run\\\\\\\_pipeline.py --source youtube
+python run_pipeline.py --source youtube
 ```
 
 The current collector retrieves public video metadata/statistics and accessible top-level comments for a limited batch of videos. The public API does not expose all fields used by the custom virality score (notably shares, saves, and retention in this workflow). Those fields should be supplied from an authorised analytics export when available. Missing values are normalised by the project and can affect the resulting score.
 
 ## Optional Integrations
 
-### Live Google Trends data
+### Live Google Trends Data
 
 The `pytrends` package is intentionally optional and is not installed by the base requirements file.
 
 ```bash
 python -m pip install pytrends
-python run\\\\\\\_pipeline.py --live-trends
+python run_pipeline.py --live-trends
 ```
 
 The integration is unofficial and can be rate-limited or break if Google Trends changes its interface. The pipeline falls back to simulated trends if the live request fails.
 
-### PostgreSQL database
+### PostgreSQL Database
 
 The default SQLite mode needs no additional package. PostgreSQL support requires the optional dependencies commented in `requirements.txt`:
 
@@ -839,17 +803,17 @@ The default SQLite mode needs no additional package. PostgreSQL support requires
 python -m pip install sqlalchemy psycopg2-binary
 ```
 
-Then set `DB\\\\\\\_URL` in `.env` using a SQLAlchemy-compatible PostgreSQL URL, for example:
+Then set `DB_URL` in `.env` using a SQLAlchemy-compatible PostgreSQL URL, for example:
 
 ```dotenv
-DB\\\\\\\_URL=postgresql+psycopg2://username:password@host:5432/database\\\\\\\_name
+DB_URL=postgresql+psycopg2://username:password@host:5432/database_name
 ```
 
 Use a managed secret store for hosted deployments. Do not commit database connection strings or passwords.
 
 ## Testing and Validation
 
-The test suite is located in `tests/test\\\\\\\_core.py` and can be run from the repository root:
+The test suite is located in `tests/test_core.py` and can be run from the repository root:
 
 ```bash
 python -m pytest -q
@@ -857,69 +821,75 @@ python -m pytest -q
 
 The included test functions cover:
 
-|Test|Validation focus|
-|-|-|
-|`test\\\\\\\_sentiment\\\\\\\_labels`|Expected labels for selected relatable, neutral, negated, and empty examples.|
-|`test\\\\\\\_viral\\\\\\\_coefficient\\\\\\\_weights\\\\\\\_shares\\\\\\\_over\\\\\\\_likes`|Confirms that the configured weights make shares contribute more than likes in the test case.|
-|`test\\\\\\\_benjamini\\\\\\\_hochberg\\\\\\\_monotone\\\\\\\_and\\\\\\\_bounded`|Checks adjusted p-values are bounded and monotonic in sorted order.|
-|`test\\\\\\\_sample\\\\\\\_size\\\\\\\_calculator`|Checks expected sample-size behaviour across effect sizes.|
-|`test\\\\\\\_ab\\\\\\\_detects\\\\\\\_planted\\\\\\\_effects`|Checks that the generated demo data contains a known format effect.|
-|`test\\\\\\\_topic\\\\\\\_ranking\\\\\\\_matches\\\\\\\_planted\\\\\\\_truth`|Checks topic ranking against patterns planted in demo generation.|
-|`test\\\\\\\_holt\\\\\\\_forecast\\\\\\\_continues\\\\\\\_trend`|Checks that the forecast continues an increasing synthetic series within bounds.|
-|`test\\\\\\\_recommender\\\\\\\_plan\\\\\\\_is\\\\\\\_balanced`|Checks recommendation count, topic uniqueness, format coverage, and range ordering.|
-|`test\\\\\\\_helpers`|Checks time-slot and topic-classification helpers.|
+| Test | Validation focus |
+|---|---|
+| `test_sentiment_labels` | Expected labels for selected relatable, neutral, negated, and empty examples. |
+| `test_viral_coefficient_weights_shares_over_likes` | Confirms that the configured weights make shares contribute more than likes in the test case. |
+| `test_benjamini_hochberg_monotone_and_bounded` | Checks adjusted p-values are bounded and monotonic in sorted order. |
+| `test_sample_size_calculator` | Checks expected sample-size behaviour across effect sizes. |
+| `test_ab_detects_planted_effects` | Checks that the generated demo data contains a known format effect. |
+| `test_topic_ranking_matches_planted_truth` | Checks topic ranking against patterns planted in demo generation. |
+| `test_holt_forecast_continues_trend` | Checks that the forecast continues an increasing synthetic series within bounds. |
+| `test_recommender_plan_is_balanced` | Checks recommendation count, topic uniqueness, format coverage, and range ordering. |
+| `test_helpers` | Checks time-slot and topic-classification helpers. |
 
 These tests are useful regression checks for the current implementation. A successful local test run should be recorded only after you execute the command in your own environment; this README does not claim that the tests have been run in every environment.
 
+The NLP evaluation routine can also be run separately:
+
+```bash
+python -m src.evaluate_nlp
+```
+
 ## Reproducibility
 
-* The project uses `SEED = 42` in `config.py` for its synthetic data generator and several resampling/model operations.
-* The default demo creates 120 posts unless another `--n-posts` value is supplied.
-* Trend demo data uses 26 weeks by default.
-* The synthetic generator anchors its timestamps relative to the current date. As a result, the random patterns are seed-controlled, but exact calendar dates shift when the generator is run on a different day.
-* The pipeline overwrites its generated database tables and CSV outputs on each run. Back up outputs before re-running if you need to preserve a prior analysis.
+- The project uses `SEED = 42` in `config.py` for its synthetic data generator and several resampling/model operations.
+- The default demo creates 120 posts unless another `--n-posts` value is supplied.
+- Trend demo data uses 26 weeks by default.
+- The synthetic generator anchors its timestamps relative to the current date. As a result, the random patterns are seed-controlled, but exact calendar dates shift when the generator is run on a different day.
+- The pipeline overwrites its generated database tables and CSV outputs on each run. Back up outputs before re-running if you need to preserve a prior analysis.
 
 ## Security and Privacy
 
 Before making the repository public:
 
-* Keep `.env`, access tokens, API keys, passwords, and database credentials out of Git.
-* Keep `.streamlit/secrets.toml` out of Git if it is introduced later.
-* Do not commit a local SQLite database unless you have deliberately inspected and approved its contents.
-* Do not publish private social-media exports, direct messages, account identifiers, or identifiable comments.
-* Use `data/private/` or `data/local/` for local data; those paths are ignored by Git.
-* Review screenshots for visible tokens, account IDs, usernames, and personal information.
-* Confirm that you have permission to collect, process, store, and publish data from the relevant platform and account.
-* Re-check `git status` before every public push.
+- Keep `.env`, access tokens, API keys, passwords, and database credentials out of Git.
+- Keep `.streamlit/secrets.toml` out of Git if it is introduced later.
+- Do not commit a local SQLite database unless you have deliberately inspected and approved its contents.
+- Do not publish private social-media exports, direct messages, account identifiers, or identifiable comments.
+- Use `data/private/` or `data/local/` for local data; those paths should remain ignored by Git.
+- Review screenshots for visible tokens, account IDs, usernames, and personal information.
+- Confirm that you have permission to collect, process, store, and publish data from the relevant platform and account.
+- Re-check `git status` before every public push.
 
 The included `.gitignore` excludes local virtual environments, `.env` files, SQLite files, generated output tables, and generated reports. It is a safety aid, not a substitute for reviewing staged files.
 
 ## Known Limitations
 
-1. **Synthetic demonstration data:** patterns are deliberately embedded in generated data to make the pipeline demonstrable. Demo findings do not establish real audience behaviour.
-2. **Relatability is a heuristic label:** linguistic triggers and polarity are proxies; they do not understand every context, sarcasm, dialect, language, or cultural nuance.
-3. **Small NLP evaluation set:** the labelled file contains 89 examples. It is not sufficient to establish broad generalisation across platforms, languages, or audiences.
-4. **Rule-based evaluation optimism:** the trigger list was tuned while reviewing the labelled examples, so its evaluation on the same set may be optimistic.
-5. **Historical comparisons are observational:** statistical significance in historical records is not proof of causation.
-6. **Recommendation model depends on historical coverage:** sparse or biased combinations can lead to unstable recommendations and model estimates.
-7. **Approximate recommendation ranges:** the P10–P90 values are built from cross-validated residual spread and are not formally calibrated uncertainty intervals.
-8. **Platform metric availability:** Instagram permissions and YouTube public API fields differ. Some inputs to the custom Viral Coefficient may be unavailable from a given API.
-9. **Trend integration is optional and unofficial:** live Google Trends retrieval through `pytrends` can fail or be rate-limited.
-10. **No automated deployment workflow is included:** the repository provides a local Streamlit app and pipeline, not a configured cloud deployment, container, or CI/CD release pipeline.
+- **Synthetic demonstration data:** patterns are deliberately embedded in generated data to make the pipeline demonstrable. Demo findings do not establish real audience behaviour.
+- **Relatability is a heuristic label:** linguistic triggers and polarity are proxies; they do not understand every context, sarcasm, dialect, language, or cultural nuance.
+- **Small NLP evaluation set:** the labelled file contains 89 examples. It is not sufficient to establish broad generalisation across platforms, languages, or audiences.
+- **Rule-based evaluation optimism:** the trigger list was tuned while reviewing the labelled examples, so its evaluation on the same set may be optimistic.
+- **Historical comparisons are observational:** statistical significance in historical records is not proof of causation.
+- **Recommendation model depends on historical coverage:** sparse or biased combinations can lead to unstable recommendations and model estimates.
+- **Approximate recommendation ranges:** the P10–P90 values are built from cross-validated residual spread and are not formally calibrated uncertainty intervals.
+- **Platform metric availability:** Instagram permissions and YouTube public API fields differ. Some inputs to the custom Viral Coefficient may be unavailable from a given API.
+- **Trend integration is optional and unofficial:** live Google Trends retrieval through `pytrends` can fail or be rate-limited.
+- **No automated deployment workflow is included:** the repository provides a local Streamlit app and pipeline, not a configured cloud deployment, container, or CI/CD release pipeline.
 
 ## Troubleshooting
 
-|Symptom|Likely cause|Suggested action|
-|-|-|-|
-|`ModuleNotFoundError` for a project package|Command was run outside the repository root or the environment is not activated|`cd` to the folder containing `run\\\\\\\_pipeline.py`, activate the virtual environment, and retry.|
-|`streamlit` command is not recognised|Dependencies are not installed in the active environment|Run `python -m pip install -r requirements.txt`; launch with `python -m streamlit run app/dashboard.py`.|
-|Dashboard says there is no data|Pipeline has not created the database tables, or `DB\\\\\\\_URL` points elsewhere|Run `python run\\\\\\\_pipeline.py` and confirm the configured database path.|
-|Instagram raises a missing-credentials error|`IG\\\\\\\_ACCESS\\\\\\\_TOKEN` or `IG\\\\\\\_USER\\\\\\\_ID` is missing|Copy `.env.example` to `.env`, fill both values, and verify account permissions.|
-|YouTube raises a missing-credentials error|API key or channel ID is missing|Configure `YOUTUBE\\\\\\\_API\\\\\\\_KEY` and `YOUTUBE\\\\\\\_CHANNEL\\\\\\\_ID` in `.env`.|
-|Live trend request fails|Optional dependency missing, rate limit, or external service change|Install `pytrends`; if the request still fails, use the simulated trend data fallback.|
-|VADER lexicon cannot be found|NLTK data is not available locally and automatic download failed|Check network access and install/download the NLTK `vader\\\\\\\_lexicon`; TextBlob or the built-in fallback may be used when VADER is unavailable.|
-|Some engagement metrics are zero|The selected API does not expose those metrics or the source export omitted them|Add the available values through the CSV templates and interpret the custom score accordingly.|
-|CSV import fails on dates or columns|`posted\\\\\\\_at` is missing/unparseable or the CSV structure differs from the template|Compare the file with `data/templates/posts\\\\\\\_template.csv` and `comments\\\\\\\_template.csv`.|
+| Symptom | Likely cause | Suggested action |
+|---|---|---|
+| `ModuleNotFoundError` for a project package | Command was run outside the repository root or the environment is not activated | Change to the folder containing `run_pipeline.py`, activate the virtual environment, and retry. |
+| `streamlit` command is not recognised | Dependencies are not installed in the active environment | Run `python -m pip install -r requirements.txt`; launch with `python -m streamlit run app/dashboard.py`. |
+| Dashboard says there is no data | Pipeline has not created the database tables, or `DB_URL` points elsewhere | Run `python run_pipeline.py` and confirm the configured database path. |
+| Instagram raises a missing-credentials error | `IG_ACCESS_TOKEN` or `IG_USER_ID` is missing | Copy `.env.example` to `.env`, fill both values, and verify account permissions. |
+| YouTube raises a missing-credentials error | API key or channel ID is missing | Configure `YOUTUBE_API_KEY` and `YOUTUBE_CHANNEL_ID` in `.env`. |
+| Live trend request fails | Optional dependency missing, rate limit, or external service change | Install `pytrends`; if the request still fails, use the simulated trend data fallback. |
+| VADER lexicon cannot be found | NLTK data is not available locally and automatic download failed | Check network access and install/download the NLTK `vader_lexicon`; TextBlob or the built-in fallback may be used when VADER is unavailable. |
+| Some engagement metrics are zero | The selected API does not expose those metrics or the source export omitted them | Add the available values through the CSV templates and interpret the custom score accordingly. |
+| CSV import fails on dates or columns | `posted_at` is missing/unparseable or the CSV structure differs from the template | Compare the file with `data/templates/posts_template.csv` and `data/templates/comments_template.csv`. |
 
 ## Deployment Notes
 
@@ -940,15 +910,15 @@ No Dockerfile, cloud-specific configuration, scheduled refresh worker, or CI/CD 
 
 The following are possible extensions, not claims about functionality already implemented:
 
-* Add a dedicated data validation layer with explicit schema contracts and richer error messages.
-* Add multilingual sentiment/relatability models and a larger independently labelled evaluation set.
-* Add model calibration and time-based holdout validation for recommendation estimates.
-* Add experiment assignment, experiment tracking, and randomisation support for causal A/B tests.
-* Add paginated API ingestion, token refresh handling, retries, and structured API error reporting.
-* Add automated tests for API adapters, database persistence, and dashboard loading.
-* Add CI checks for linting, type checking, unit tests, and dependency vulnerability scanning.
-* Add an authenticated deployment mode and a scheduled data-refresh process.
-* Add a versioned data dictionary and model/analysis run metadata for auditability.
+- Add a dedicated data validation layer with explicit schema contracts and richer error messages.
+- Add multilingual sentiment/relatability models and a larger independently labelled evaluation set.
+- Add model calibration and time-based holdout validation for recommendation estimates.
+- Add experiment assignment, experiment tracking, and randomisation support for causal A/B tests.
+- Add paginated API ingestion, token refresh handling, retries, and structured API error reporting.
+- Add automated tests for API adapters, database persistence, and dashboard loading.
+- Add CI checks for linting, type checking, unit tests, and dependency vulnerability scanning.
+- Add an authenticated deployment mode and a scheduled data-refresh process.
+- Add a versioned data dictionary and model/analysis run metadata for auditability.
 
 ## Contributing
 
@@ -972,23 +942,20 @@ No `LICENSE` file is included in the supplied project. Until a license is select
 
 This project uses and integrates the following libraries and platform interfaces:
 
-* [Python](https://www.python.org/) — application language.
-* [Pandas](https://pandas.pydata.org/docs/) and [NumPy](https://numpy.org/doc/) — data manipulation and numerical operations.
-* [SciPy](https://docs.scipy.org/doc/scipy/) — statistical tests and statistical distributions.
-* [scikit-learn](https://scikit-learn.org/stable/) — TF-IDF, Logistic Regression, Gradient Boosting, and model evaluation.
-* [Streamlit](https://docs.streamlit.io/) — interactive application framework.
-* [Plotly](https://plotly.com/python/) — interactive data visualisation.
-* [NLTK](https://www.nltk.org/) and [TextBlob](https://textblob.readthedocs.io/) — polarity analysis support.
-* [Instagram Graph API](https://developers.facebook.com/docs/instagram-platform/) — eligible Instagram account data access.
-* [YouTube Data API v3](https://developers.google.com/youtube/v3) — public video/channel data access.
-* [SQLite](https://www.sqlite.org/docs.html) — default local persistence layer.
+- [Python](https://www.python.org/) — application language.
+- [Pandas](https://pandas.pydata.org/) and [NumPy](https://numpy.org/) — data manipulation and numerical operations.
+- [SciPy](https://scipy.org/) — statistical tests and statistical distributions.
+- [scikit-learn](https://scikit-learn.org/) — TF-IDF, Logistic Regression, Gradient Boosting, and model evaluation.
+- [Streamlit](https://streamlit.io/) — interactive application framework.
+- [Plotly](https://plotly.com/) — interactive data visualisation.
+- [NLTK](https://www.nltk.org/) and [TextBlob](https://textblob.readthedocs.io/) — polarity analysis support.
+- [Instagram Graph API](https://developers.facebook.com/docs/instagram-api/) — eligible Instagram account data access.
+- [YouTube Data API v3](https://developers.google.com/youtube/v3) — public video/channel data access.
+- [SQLite](https://www.sqlite.org/) — default local persistence layer.
 
-\---
+---
 
-<div align="center">
-
-**The Data-Driven Social Engagement Initiative**  
-*Measure engagement. Understand audience signals. Make better-informed content decisions.*
-
-</div>
-
+<p align="center">
+  <strong>The Data-Driven Social Engagement Initiative</strong><br />
+  Measure engagement. Understand audience signals. Make better-informed content decisions.
+</p>
