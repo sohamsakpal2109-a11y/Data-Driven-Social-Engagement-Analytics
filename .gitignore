@@ -1,0 +1,68 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode, caches, test artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated analytical CSV outputs (re-created by run_pipeline.py)
+data/posts.csv
+data/comments.csv
+data/topic_summary.csv
+data/ab_results.csv
+data/recommendations.csv
+data/trends.csv
+data/trend_analysis.csv
+data/trend_forecast.csv
+data/feature_importance.csv
+data/data_quality.csv
+data/nlp_metrics.csv
+data/nlp_confusion.csv
+data/nlp_errors.csv
+data/structured_dataset_posts.csv
+data/structured_dataset_comments.csv
+
+# Keep the labelled NLP reference set and CSV input templates
+!data/labeled_comments.csv
+!data/templates/*.csv
+
+# Generated report
+reports/strategy_report.md
+
+# Local/private datasets
+data/private/
+data/local/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local agent/cache folders
+.agents/
+.claude/

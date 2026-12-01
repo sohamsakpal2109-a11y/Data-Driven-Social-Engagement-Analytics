@@ -1,0 +1,14 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+requests>=2.31
+python-dotenv>=1.0
+streamlit>=1.36
+plotly>=5.18
+nltk>=3.8          # VADER polarity (lexicon auto-downloads once)
+textblob>=0.17     # fallback polarity engine
+pytest>=7.0        # optional: python -m pytest
+# --- optional extras ---
+# pytrends>=4.9                              # live Google Trends  (--live-trends)
+# sqlalchemy>=2.0 psycopg2-binary>=2.9       # PostgreSQL / Supabase / Neon free tier
